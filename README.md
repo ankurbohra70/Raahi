@@ -29,13 +29,3 @@ RAAHI APP has an e-wallet where users can add money at once and the wallet will 
 ## License
 
 Distributed under the MIT License. See `LICENSE` for more information.
-
-
-<!-- CONTACT -->
-## Contact
-
-[Nitesh Kumar](https://www.linkedin.com/in/nitesh-kumar-4a223716b/)
-
-[Sahil Gupta](https://www.linkedin.com/in/sahilgupta04/)
-
-[Ankit Kumar](https://www.linkedin.com/in/ankit628792/)
